@@ -6,7 +6,7 @@ date: 2026-08-11
 category: Safety
 category_slug: safety
 cta_strength: strong
-hero_image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "People working on laptops in a cafe"
 hero_caption: "Leaving well is a safety skill, not an insult to the last stranger."
 ---
@@ -14,6 +14,8 @@ hero_caption: "Leaving well is a safety skill, not an insult to the last strange
 Skip culture has a reputation for being cold. Sometimes it is. It is also how millions of people avoided worse nights. The skill is not skipping more. The skill is skipping cleanly, reporting when it counts, and leaving the session before you turn mean. Drama is extra. Extra is how a bad match becomes a bad evening.
 
 This sits next to Omezy’s [safety tips](https://omezy.net/safety-tips.html). Here the focus is the three exits: skip, report, leave the product.
+
+The [adult random chat safety checklist]({{ "/adult-random-chat-safety-checklist/" | relative_url }}) covers setup and privacy. For quieter ways to end an ordinary conversation, see [anonymous chat etiquette]({{ "/anonymous-chat-etiquette-after-omegle/" | relative_url }}).
 
 ## Skip is a tool not a verdict
 

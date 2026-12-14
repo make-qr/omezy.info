@@ -5,7 +5,7 @@ Checks:
 - duplicate H2 headings within a post
 - forbidden padding phrases
 - word count >= 1000
-- hero_image present
+- image present
 - at least one inline image
 - duplicate images across posts (hero or first inline)
 - consecutive duplicate long paragraphs
@@ -62,9 +62,9 @@ def main() -> int:
         if words < MIN_WORDS:
             fail(f"{f.name}: only {words} words (<{MIN_WORDS})", errors)
 
-        hm = re.search(r'^hero_image:\s*"([^"]+)"', fm, re.M)
+        hm = re.search(r'^image:\s*"([^"]+)"', fm, re.M)
         if not hm:
-            fail(f"{f.name}: missing hero_image", errors)
+            fail(f"{f.name}: missing image", errors)
         else:
             hero = hm.group(1)
             if hero in heroes:

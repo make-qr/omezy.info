@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Chat culture around Omezy
+title: Random Chat Culture, Etiquette & Privacy
 description: >-
-  Omezy Journal culture essays — why people still search Omegle-style chat, etiquette after shutdown, guest vs sign-in.
+  Learn why people still look for Omegle-style chat, how guest mode affects privacy, and what good anonymous chat etiquette looks like.
 permalink: /category/chat-culture/
 full_width: true
 page_kind: archive
@@ -10,8 +10,8 @@ category_slug: chat-culture
 ---
 
 <section class="archive-header">
-  <h1>Culture</h1>
-  <p class="archive-lead">The feeling people still search for — and how stranger chat works in 2026 without the old chaos. Written for Omezy readers.</p>
+  <h1>Random chat culture, etiquette, and privacy</h1>
+  <p class="archive-lead">Explore what changed after Omegle shut down, what guest mode shares, and how to respect someone’s boundaries in an anonymous chat.</p>
 </section>
 
 {% include category-pills.html active='chat-culture' %}

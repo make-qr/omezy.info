@@ -6,14 +6,16 @@ date: 2026-08-12
 category: Use cases
 category_slug: use-cases
 cta_strength: strong
-hero_image: "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "Language learning books and notes on a desk"
 hero_caption: "Five messy minutes with a person beats twenty perfect minutes with a page."
 ---
 
 Language apps will wait for you forever. A stranger will not. That is exactly why a five-minute random chat can teach you what a streak calendar cannot: how your mouth behaves when another human is actually listening. This is not a replacement for classes. It is a warm-up you can do on a weeknight without booking a tutor.
 
-Omezy is a reasonable room for this if you are 18+, honest about being a learner, and willing to skip people who want a different kind of chat. Start on [omezy.net](https://omezy.net/), add a language-related interest if you have one, and keep the session short on purpose.
+Omezy is a reasonable room for this if you are 18+, honest about being a learner, and willing to skip people who want a different kind of chat. On [Omezy](https://omezy.net/) you can add a language-related interest before joining. Keep the session short on purpose, and mention what you are practicing before you ask for help.
+
+To find a starting topic, try [picking a useful interest tag]({{ "/how-interest-tags-improve-stranger-chat/" | relative_url }}). If speaking live feels rushed, compare [text and voice chat]({{ "/text-vs-voice-vs-video-which-to-pick/" | relative_url }}) before your next practice session.
 
 ## Why short chats beat a textbook hour
 

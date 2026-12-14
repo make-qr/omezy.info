@@ -6,7 +6,7 @@ date: 2026-08-13
 category: Use cases
 category_slug: use-cases
 cta_strength: strong
-hero_image: "https://images.unsplash.com/photo-1511295742362-92c96b5adb10?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1774519885631-b6c64d098a2f?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "City lights at night seen from a window"
 hero_caption: "Late-night chat should be smaller than the hour, not a second job."
 ---
@@ -14,6 +14,8 @@ hero_caption: "Late-night chat should be smaller than the hour, not a second job
 Late night has a different gravity. The same joke that would be fine at 4 p.m. can feel like a confession at 1 a.m. The same stranger can feel like a lifeboat. That is why night sessions need a smaller design, not a bigger hope. This is a guide for adults who want a low-pressure conversation after the house goes quiet — without turning random chat into the only light in the room.
 
 You can do this on [Omezy](https://omezy.net/) in text or voice if video is too much. Pair it with the [safety checklist](/adult-random-chat-safety-checklist/) if you are tired enough to bargain badly.
+
+Try a few [low-pressure icebreakers]({{ "/icebreakers-that-dont-feel-creepy-2026/" | relative_url }}) if you want to keep the conversation light. If you need to get out quickly, see [how to leave or report a match]({{ "/skip-report-leave-without-drama/" | relative_url }}).
 
 ## Why nights feel heavier
 

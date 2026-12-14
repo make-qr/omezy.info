@@ -32,6 +32,7 @@ Alternatively: CNAME flattening `@` → `make-qr.github.io`.
 - https://omezy.info/what-to-say-first-on-random-video-chat/
 - https://omezy.info/sitemap.xml
 - https://omezy.info/robots.txt
+- Check that the Start chatting links open https://minglezy.com/.
 
 ## 5. Search Console (anh)
 

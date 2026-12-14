@@ -6,7 +6,7 @@ date: 2026-08-05
 category: How-to
 category_slug: how-to-chat
 cta_strength: strong
-hero_image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "Friends talking and laughing together"
 hero_caption: "The best icebreaker is a handle the other person can grab in one sentence."
 ---
@@ -14,6 +14,8 @@ hero_caption: "The best icebreaker is a handle the other person can grab in one 
 Creepy is not a mystery. In random chat it usually means one of four things: you commented on their body before they commented on the weather, you asked a question that only has a trap answer, you treated silence as consent to escalate, or you used a line that has been a pickup script since 2012. Adults have seen the scripts. They skip them the way they skip ads.
 
 This is a 2026 icebreaker guide for people who want a conversation, not a conquest. It assumes 18+, a skip button, and a product like [Omezy](https://omezy.net/) where you can match on interests instead of relying on chaos.
+
+If a shared topic is how you matched, see [how to turn an interest tag into a question]({{ "/how-interest-tags-improve-stranger-chat/" | relative_url }}). On camera, these [random video chat openers]({{ "/what-to-say-first-on-random-video-chat/" | relative_url }}) give you a few ways to get started.
 
 ## Why most icebreakers fail
 
@@ -75,4 +77,4 @@ For a shared tag: “We both claimed ‘music.’ Prove it with a song you overp
 
 For a night that feels heavy: “Low pressure on my side. Small talk is allowed. Silence for a second is allowed. Escalation is not.”
 
-The last line is the one that prevents creepy. You have said the rules without sounding like a cop. Then you keep them. Icebreakers are not magic. They are a first offer. The second offer is how you behave when they answer. On Omezy you can [start as a guest](https://omezy.net/), add a couple of true tags, and practice these lines until they stop feeling like lines.
+The last line is the one that prevents creepy. You have said the rules without sounding like a cop. Then you keep them. Icebreakers are not magic. They are a first offer. The second offer is how you behave when they answer. Pick one line that feels natural, say it in your own words, and give the other person room to answer. If the chat service asks for a topic, choose one you can talk about comfortably.

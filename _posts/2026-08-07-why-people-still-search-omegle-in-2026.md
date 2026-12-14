@@ -6,12 +6,14 @@ date: 2026-08-07
 category: Culture
 category_slug: chat-culture
 cta_strength: soft
-hero_image: "https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "People working on laptops in a shared space"
 hero_caption: "People still type an old name because they want a specific kind of low-stakes stranger."
 ---
 
 Omegle the company is not what it was. The search bar does not care. Every year since the shutdown, people still type the word because they want a feeling: a stranger, quickly, without a profile that follows them around. This article is about that feeling, not a recap of corporate history. If you want the shutdown timeline, Omezy already keeps a product page for that. Here we talk about why the query will not die, and how to chase the feeling without walking into a clone that only wants your webcam.
+
+If you are trying random chat again, read the [adult random chat safety checklist]({{ "/adult-random-chat-safety-checklist/" | relative_url }}) and brush up on [camera consent and anonymous chat etiquette]({{ "/anonymous-chat-etiquette-after-omegle/" | relative_url }}).
 
 ## The search is about a feeling
 

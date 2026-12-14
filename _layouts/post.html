@@ -25,9 +25,10 @@ full_width: true
     {% endif %}
   </header>
 
-  {% if page.hero_image or page.image %}
+  {% include post-cover.html post=page %}
+  {% if cover %}
   <figure class="post-hero">
-    <img src="{% if page.hero_image contains 'http' %}{{ page.hero_image }}{% else %}{{ page.hero_image | default: page.image | relative_url }}{% endif %}" alt="{{ page.hero_alt | default: page.title }}" width="1200" height="630" loading="eager">
+    <img src="{{ cover_src | escape }}" alt="{{ page.hero_alt | default: page.title | escape }}" width="1200" height="630" fetchpriority="high">
     {% if page.hero_caption %}<figcaption>{{ page.hero_caption }}</figcaption>{% endif %}
   </figure>
   {% endif %}
@@ -47,7 +48,7 @@ full_width: true
 
       <footer class="post-footer">
         <a href="{{ '/posts/' | relative_url }}">← All posts</a>
-        <a href="{{ site.chat_url }}" class="cta-chat chat-cta-link" data-cta="chat" data-cta-placement="footer">Start chatting on Omezy</a>
+        <a href="{{ site.chat_url }}" class="cta-chat chat-cta-link" data-cta="chat" data-cta-placement="footer">Start chatting on Minglezy</a>
       </footer>
     </div>
 
@@ -59,8 +60,7 @@ full_width: true
       {% include related-posts.html %}
       <div class="sidebar-cta">
         <p><strong>Ready to talk?</strong></p>
-        <p class="text-muted">Free random text, voice, or video chat in your browser. 18+.</p>
-        <a class="btn chat-cta-link" href="{{ site.chat_url }}" data-cta="chat" data-cta-placement="sidebar">Try Omezy free</a>
+        <a class="btn chat-cta-link" href="{{ site.chat_url }}" data-cta="chat" data-cta-placement="sidebar">Start chatting on Minglezy</a>
       </div>
     </aside>
   </div>

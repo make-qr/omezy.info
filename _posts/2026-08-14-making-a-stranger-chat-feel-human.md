@@ -6,7 +6,7 @@ date: 2026-08-14
 category: Use cases
 category_slug: use-cases
 cta_strength: strong
-hero_image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "People talking together in a bright workspace"
 hero_caption: "A human chat is two people trading small true things, not a perfect script."
 ---
@@ -14,6 +14,8 @@ hero_caption: "A human chat is two people trading small true things, not a perfe
 The complaint about random chat is that it feels like a vending machine: insert greeting, receive skip. Sometimes that is the room. Sometimes it is the way we show up — extracting, performing, never putting a real object on the table. This guide is about making a stranger chat feel human without pretending you are old friends. Human here means: they could tell you were a person, and you could tell they were one too, even if it only lasted seven minutes.
 
 You do not need a soulmate. You need a few true sentences. [Omezy](https://omezy.net/) will get you a match. The sentences are still your job.
+
+If you are getting stuck at hello, start with [simple random chat icebreakers]({{ "/icebreakers-that-dont-feel-creepy-2026/" | relative_url }}). For pacing and boundaries, see [how to handle consent and exits in anonymous chat]({{ "/anonymous-chat-etiquette-after-omegle/" | relative_url }}).
 
 ## The difference between random and hollow
 
@@ -71,4 +73,4 @@ Wish them a decent night in your head and go. The next match is not a sequel. Do
 
 If you got a human seven minutes, count it. We under-count ordinary warmth because it did not become a relationship. Ordinary warmth is still the thing you came for.
 
-Making a stranger chat feel human is not a trick. It is second-layer questions, one small true share, a named pause, and respect for the exit. You can practice all four tonight on [omezy.net](https://omezy.net/) — text, voice, or video, guest start, skip anytime. Be a person. Let them be one. Leave while that is still true.
+Making a stranger chat feel human is not a trick. It is second-layer questions, one small true share, a named pause, and respect for the exit. You can practice all four in a short chat. Pick one follow-up question to try, then give the other person time to answer before you change the subject. Be a person. Let them be one. Leave while that is still true.

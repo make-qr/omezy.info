@@ -2,9 +2,9 @@
 
 Official blog of [omezy.net](https://omezy.net/). Long-form how-to, culture, safety, and use-case guides for adult random text, voice, and video chat.
 
-**Live:** https://omezy.info  
-**CTA:** https://omezy.net/ (homepage — not `chat.html`)  
-**Repo:** https://github.com/make-qr/omezy.info
+- **Live:** https://omezy.info
+- **CTA:** https://minglezy.com/ (configured in `_config.yml`)
+- **Repo:** https://github.com/make-qr/omezy.info
 
 This is a brand journal, not a hidden PBN. Footer and nav say so.
 

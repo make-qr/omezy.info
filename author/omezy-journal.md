@@ -1,19 +1,18 @@
 ---
 layout: default
-title: Omezy Journal
+title: About the Omezy Journal Editorial Team
 permalink: /author/omezy-journal/
 full_width: true
-excerpt: Editorial team behind Omezy Journal — the official blog of omezy.net.
+description: Meet the editorial team behind Omezy Journal and browse its guides to conversation, etiquette, and safety for adults in random chat.
 ---
 
 <section class="archive-header">
-  <h1>Omezy Journal</h1>
+  <h1>About Omezy Journal</h1>
   <p class="archive-lead">We write the official how-to and culture guides for Omezy — random text, voice, and video chat for adults.</p>
 </section>
 
 <div class="author-card">
-  <p>Omezy Journal is the editorial name for guides published at <a href="https://omezy.info/">omezy.info</a>. The product lives at <a href="https://omezy.net/">omezy.net</a>. We do not hide that relationship: this is the brand blog, not a third-party review mill.</p>
-  <p>Articles here stay on long-form how-to, etiquette, safety habits, and use cases. Short product pages (alternatives roundups, legal, the chat app itself) stay on omezy.net.</p>
+  <p>Omezy Journal is the official blog of <a href="{{ site.main_site }}">omezy.net</a>. We cover how to start a conversation, what to share, and how to handle an uncomfortable match.</p>
 </div>
 
 <section class="home-section">

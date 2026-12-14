@@ -6,14 +6,16 @@ date: 2026-08-03
 category: How-to
 category_slug: how-to-chat
 cta_strength: strong
-hero_image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "Person on a laptop during a video conversation"
 hero_caption: "Video chat rewards a first line that is specific, short, and easy to answer."
 ---
 
 Random video chat is unforgiving in a way text chat is not. The other person can see your face, hear your room, and decide in a glance whether this match is worth another ten seconds. That is not vanity. It is how skip-heavy rooms work. If your first line is a blank stare, a grunted “hey,” or a joke that only you find funny, most adults will move on. This guide is about the first three seconds: what to say, what to skip, and how to recover when the other person answers with something thin.
 
-Omezy is built for that moment. You pick text, voice, or video, add interests if you want a better first match, and you can skip without writing a resignation letter. The product lives at [omezy.net](https://omezy.net/). This article is the human side of pressing Start.
+Omezy is built for that moment. You pick text, voice, or video, add one optional interest to give the conversation a starting point, and you can skip without writing a resignation letter. The product lives at [omezy.net](https://omezy.net/). This article is the human side of pressing Start.
+
+If you want more examples, browse these [low-pressure icebreakers]({{ "/icebreakers-that-dont-feel-creepy-2026/" | relative_url }}). Once the other person answers, try these [follow-up questions and ways to recover a pause]({{ "/making-a-stranger-chat-feel-human/" | relative_url }}).
 
 ## The first three seconds
 
@@ -47,7 +49,7 @@ Do not narrate their appearance as if they cannot hear you. “You’re cute” 
 
 If the other person is clearly not interested — looking away, one-word answers, hand on the skip button — do not chase. Chasing on video looks worse than chasing in text. End cleanly: “I’ll let you go. Have a decent night.” Then skip. You are practicing being someone you would want to match with, not winning a round.
 
-![Two people on a video call, laptops open](https://images.unsplash.com/photo-1588196749597-9ff147d636d5?auto=format&fit=crop&w=1200&q=80)
+![Woman using a laptop for a video call](https://images.unsplash.com/photo-1616587226157-48e49175ee20?auto=format&fit=crop&w=1200&q=80)
 
 ## After they answer
 

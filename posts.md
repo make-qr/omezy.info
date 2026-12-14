@@ -1,17 +1,16 @@
 ---
 layout: default
-title: All Omezy Journal articles
+title: All Random Chat Guides
 description: >-
-  Browse every Omezy Journal guide — how-to, culture, safety, and use cases for Omezy random
-  text, voice, and video chat on omezy.info.
+  Browse all Omezy Journal guides to random chat, including conversation starters, safety checklists, anonymous chat etiquette, and language practice.
 permalink: /posts/
 full_width: true
 page_kind: archive
 ---
 
 <section class="archive-header">
-  <h1>All Omezy articles</h1>
-  <p class="archive-lead">How to start on Omezy, stay safe, and keep a stranger conversation human. Official journal of <a href="{{ site.main_site }}">omezy.net</a>.</p>
+  <h1>All random chat guides</h1>
+  <p class="archive-lead">Find a first line, protect your privacy, or get ideas for your next conversation by text, voice, or video.</p>
 </section>
 
 {% include category-pills.html active='all' %}

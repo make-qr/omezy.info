@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Safety guides for Omezy chat
+title: Random Chat Safety Guides for Adults
 description: >-
-  Adult Omezy safety checklists — skip, report, leave, and calm habits for random text, voice, and video chat.
+  Protect your privacy in random text, voice, or video chat. Learn what to check before joining and when to skip, report, or leave a match.
 permalink: /category/safety/
 full_width: true
 page_kind: archive
@@ -10,8 +10,8 @@ category_slug: safety
 ---
 
 <section class="archive-header">
-  <h1>Safety on Omezy</h1>
-  <p class="archive-lead">Checklists and habits for 18+ stranger chat — skip, report, leave, and keep the night from getting worse.</p>
+  <h1>Random chat safety guides for adults</h1>
+  <p class="archive-lead">Check what you share before joining a match and know how to skip, report, or leave when a conversation crosses a boundary.</p>
 </section>
 
 {% include category-pills.html active='safety' %}

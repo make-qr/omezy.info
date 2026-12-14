@@ -1,9 +1,8 @@
 ---
 layout: default
-title: How-to chat guides for Omezy
+title: Random Chat Tips, Openers & Icebreakers
 description: >-
-  Practical Omezy how-to guides — openers, text vs voice vs video, icebreakers, and interest tags
-  for better stranger matches.
+  Find opening lines for random chat, choose between text, voice, and video, and turn a shared interest into an easy first question.
 permalink: /category/how-to-chat/
 full_width: true
 page_kind: archive
@@ -11,8 +10,8 @@ category_slug: how-to-chat
 ---
 
 <section class="archive-header">
-  <h1>How-to for Omezy</h1>
-  <p class="archive-lead">Openers, modes, icebreakers, and tags — the mechanics of a better first match on Omezy-style random chat.</p>
+  <h1>Random chat tips and icebreakers</h1>
+  <p class="archive-lead">Choose a chat mode, find something to say first, and use a shared interest to get past the opening hello.</p>
 </section>
 
 {% include category-pills.html active='how-to-chat' %}

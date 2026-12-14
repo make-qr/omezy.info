@@ -6,12 +6,14 @@ date: 2026-08-08
 category: Culture
 category_slug: chat-culture
 cta_strength: soft
-hero_image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "Adult at a laptop in a bright room"
 hero_caption: "Skip culture still needs manners — especially when nobody knows your name."
 ---
 
 When a famous anonymous chat room closed, a lot of people took the wrong lesson: that the problem was anonymity itself. The better lesson is that anonymity without etiquette becomes a sewer, and etiquette without a skip button becomes a trap. You want both. This is a manners guide for adult random chat in the years after that era — how to behave when the other person can vanish, and you can too.
+
+Before you go live, read the [privacy and safety checklist for random chat]({{ "/adult-random-chat-safety-checklist/" | relative_url }}). If a match crosses a boundary, use this guide to [skipping, reporting, and leaving]({{ "/skip-report-leave-without-drama/" | relative_url }}).
 
 ## Anonymity is not a free pass
 

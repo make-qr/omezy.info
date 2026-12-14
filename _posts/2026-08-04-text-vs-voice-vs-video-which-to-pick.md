@@ -6,7 +6,7 @@ date: 2026-08-04
 category: How-to
 category_slug: how-to-chat
 cta_strength: strong
-hero_image: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=80"
+image: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=1200&q=80"
 hero_alt: "Microphone on a desk for voice chat"
 hero_caption: "Voice sits between the privacy of text and the presence of video."
 ---
@@ -14,6 +14,8 @@ hero_caption: "Voice sits between the privacy of text and the presence of video.
 People talk about random chat as if it were one activity. It is three. Text is a typing sport. Voice is a conversation with your face still private. Video is a small room you both enter. Picking the wrong mode for your night is how you end up exhausted after six skips and blaming “strangers” instead of the format.
 
 Omezy lets you choose text, voice, or video on the homepage before you accept the 18+ terms and enter a match. That choice is the first safety tool and the first comfort tool. This guide is how to make it on purpose.
+
+If you choose video, prepare one of these [first lines for random video chat]({{ "/what-to-say-first-on-random-video-chat/" | relative_url }}). If you plan to start as a guest, check [what guest mode shares and how long sessions last]({{ "/guest-mode-vs-sign-in-random-chat/" | relative_url }}).
 
 ## What each mode actually costs you
 

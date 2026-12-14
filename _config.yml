@@ -1,6 +1,6 @@
 title: Omezy Journal
-tagline: Omegle chat guides to talk to a stranger
-description: Omezy Journal on omezy.info — guides for Omegle chat on Omezy. Talk to a stranger by text, voice, or video, with safety and etiquette. 18+.
+tagline: Random chat guides for adults
+description: The official Omezy journal covers conversation starters, chat etiquette, and safety for adults who talk to strangers by text, voice, or video.
 url: https://omezy.info
 baseurl: ""
 lang: en
@@ -16,7 +16,7 @@ plugins:
   - jekyll-seo-tag
 
 main_site: https://omezy.net/
-chat_url: https://omezy.net/
+chat_url: https://minglezy.com/
 safety_url: https://omezy.net/safety-tips.html
 
 google_analytics: G-PXD8HD0HK6

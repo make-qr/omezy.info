@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Omezy use-case guides
+title: Random Chat Ideas & Language Practice
 description: >-
-  Omezy use cases — language practice, late-night low-pressure talk, and making a stranger chat feel human.
+  Use short random chats to practice a language, find a low-pressure topic for a quiet night, or ask better follow-up questions.
 permalink: /category/use-cases/
 full_width: true
 page_kind: archive
@@ -10,8 +10,8 @@ category_slug: use-cases
 ---
 
 <section class="archive-header">
-  <h1>Use cases</h1>
-  <p class="archive-lead">Language warm-ups, quiet nights, and the small skills that make an Omezy match feel like a person — not a slot machine.</p>
+  <h1>Ideas for your next random chat</h1>
+  <p class="archive-lead">Try a five-minute language exercise, choose a quiet topic for a late-night conversation, or find a follow-up question when the chat stalls.</p>
 </section>
 
 {% include category-pills.html active='use-cases' %}
