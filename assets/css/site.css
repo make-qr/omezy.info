@@ -1055,3 +1055,8 @@ body.page-post {
   .post-card-grid { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
 }
+
+/* Wide article tables scroll inside themselves on phones */
+@media (max-width: 640px) {
+  .prose table { display: block; overflow-x: auto; }
+}

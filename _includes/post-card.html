@@ -14,6 +14,8 @@
     <a class="post-card-tag tag-guide" href="{{ '/category/safety/' | relative_url }}">Safety</a>
     {% elsif post.category_slug == 'use-cases' %}
     <a class="post-card-tag tag-romance" href="{{ '/category/use-cases/' | relative_url }}">Use cases</a>
+    {% elsif post.category_slug == 'omezy' %}
+    <a class="post-card-tag tag-advice" href="{{ '/category/omezy/' | relative_url }}">Omezy</a>
     {% elsif post.category %}
     <span class="post-card-tag tag-essay">{{ post.category }}</span>
     {% endif %}
