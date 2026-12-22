@@ -22,7 +22,7 @@ Omezyの代わりを探す理由はさまざまです。待ち時間が長い、
 | Umingle | テキスト、ビデオ | ブラウザ | 国と言語のフィルターはPremium |
 | Joingy | テキスト、ビデオ | ブラウザ | テキスト専用の場所がある |
 | Chatroulette | ビデオ（文字も可） | ブラウザ、iOS、Android | 女性フィルターにはサイト内通貨が必要 |
-| OmeTV | ビデオ | ブラウザ、アプリ | 2025年にアプリがストアから削除された |
+| OmeTV | ビデオ | ブラウザ、アプリ | 2025年にオーストラリアのストアから削除 |
 | Monkey | ビデオ（メッセージも可） | ブラウザ、Android | ログインが必要 |
 
 どれも大人向けです。必要な機能がある場合は、登録や支払いの前に各サイトで確認してください。
@@ -45,7 +45,7 @@ Omezyの代わりを探す理由はさまざまです。待ち時間が長い、
 
 ## OmeTV：定番のビデオ形式
 
-特に有名なサイトの1つです。2025年10月、[B&Tは](https://www.bandt.com.au/chat-roulette-app-removed-from-google-apple-as-social-media-ban-looms/)、大人が子どもに接触しているというオーストラリア当局の懸念を受け、AppleとGoogleがアプリを削除したと報じました。現在の状況はストアで確認してください。
+特に有名なサイトの1つです。2025年10月、[オーストラリアの規制当局は](https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-removal-of-video-chat-service-used-for-child-grooming)、大人が子どもに近づく手段として使われていたため、AppleとGoogleが同国のストアからアプリを削除したと発表しました。詳しくは[OmeTVのレビュー](/ja/ometv-review/)をどうぞ。
 
 ## Monkey：友だちと一緒に
 

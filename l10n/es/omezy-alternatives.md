@@ -22,7 +22,7 @@ Se busca una alternativa a Omezy por motivos normales: la cola va lenta, se acab
 | Umingle | Texto, video | Navegador | El plan Premium añade filtros de país e idioma |
 | Joingy | Texto, video | Navegador | Sección aparte solo de texto |
 | Chatroulette | Video, con opción de texto | Navegador, iOS, Android | El filtro de mujeres cuesta moneda interna |
-| OmeTV | Video | Navegador, app móvil | Su app fue retirada de las tiendas en 2025 |
+| OmeTV | Video | Navegador, app móvil | App retirada en Australia en 2025 |
 | Monkey | Video, con mensajes | Navegador, Android | Pide iniciar sesión |
 
 Todos son servicios para adultos. Si una función es clave para ti, confírmala antes de registrarte o pagar.
@@ -45,7 +45,7 @@ Existe desde 2009 y dice combinar control automático y moderadores humanos. Per
 
 ## OmeTV: un formato de video conocido
 
-Es uno de los nombres más populares. En octubre de 2025, [B&T informó](https://www.bandt.com.au/chat-roulette-app-removed-from-google-apple-as-social-media-ban-looms/) de que Apple y Google habían retirado su app tras la presión del regulador australiano por contactos de adultos con menores. Comprueba su estado actual en tu tienda.
+Es uno de los nombres más populares. En octubre de 2025, [el regulador australiano anunció](https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-removal-of-video-chat-service-used-for-child-grooming) que Apple y Google habían retirado su app de las tiendas de Australia, porque había adultos que la usaban para captar a menores. Los detalles están en nuestro [análisis de OmeTV](/es/ometv-review/).
 
 ## Monkey: para entrar con un amigo
 

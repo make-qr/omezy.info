@@ -4,6 +4,7 @@
     <div class="footer-links">
       {% for k in site.data.l10n.keys %}<a href="{{ '/' | append: page.lang | append: '/' | append: k | append: '/' | relative_url }}">{{ t.nav[forloop.index0] }}</a>
       {% endfor %}
+      <a href="{{ '/' | append: page.lang | append: '/sites-like-omegle/' | relative_url }}">{{ t.like }}</a>
       <a href="{{ site.main_site }}">omezy.net</a>
       <a href="{{ site.chat_url }}" class="chat-cta-link" data-cta="chat" data-cta-placement="footer-col">{{ t.chat }}</a>
     </div>

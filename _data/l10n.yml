@@ -1,8 +1,11 @@
 # Interface text for the translated Omezy pages in /l10n/. English lives in _posts.
 order: [en, es, fr, de, pt, ja, ko, vi]
 keys: [what-is-omezy, is-omezy-safe, omezy-app, omezy-alternatives, omezy-vs-omegle]
+review_keys: [sites-like-omegle, ometv-review, uhmegle-review, umingle-review, monkey-app-review, chitchat-gg-review]
 en: {name: English}
 es:
+  reviews: Análisis de webs de chat
+  like: Webs parecidas a Omegle
   name: Español
   date: 22 de diciembre de 2026
   title: "Guía de Omezy: cómo funciona, seguridad, app y alternativas"
@@ -18,6 +21,8 @@ es:
   menu: Abrir el menú
   footer: "Guías para adultos sobre chat al azar. Solo mayores de 18 años. Sin relación con Omegle.com LLC."
 fr:
+  reviews: Avis sur les sites de chat
+  like: Sites comme Omegle
   name: Français
   date: 22 décembre 2026
   title: "Guide Omezy : fonctionnement, sécurité, appli et alternatives"
@@ -33,6 +38,8 @@ fr:
   menu: Ouvrir le menu
   footer: "Guides du chat aléatoire pour adultes. Réservé aux 18 ans et plus. Sans lien avec Omegle.com LLC."
 de:
+  reviews: Chat-Websites im Überblick
+  like: Seiten wie Omegle
   name: Deutsch
   date: 22. Dezember 2026
   title: "Omezy-Ratgeber: Funktionen, Sicherheit, App und Alternativen"
@@ -48,6 +55,8 @@ de:
   menu: Menü öffnen
   footer: "Ratgeber zum Zufallschat für Erwachsene. Nur ab 18 Jahren. Keine Verbindung zu Omegle.com LLC."
 pt:
+  reviews: Análises de sites de chat
+  like: Sites parecidos com o Omegle
   name: Português
   date: 22 de dezembro de 2026
   title: "Guia do Omezy: como funciona, segurança, app e alternativas"
@@ -63,6 +72,8 @@ pt:
   menu: Abrir o menu
   footer: "Guias de chat aleatório para adultos. Somente maiores de 18 anos. Sem vínculo com a Omegle.com LLC."
 ja:
+  reviews: チャットサイトのレビュー
+  like: Omegleに似たサイト
   name: 日本語
   date: 2026年12月22日
   title: "Omezyガイド：使い方、安全性、アプリ、代わりのサイト"
@@ -78,6 +89,8 @@ ja:
   menu: メニューを開く
   footer: "大人向けのランダムチャットガイドです。18歳以上限定。Omegle.com LLCとは関係ありません。"
 ko:
+  reviews: 채팅 사이트 리뷰
+  like: Omegle과 비슷한 사이트
   name: 한국어
   date: 2026년 12월 22일
   title: "Omezy 가이드: 이용 방법, 안전, 앱, 대안"
@@ -93,6 +106,8 @@ ko:
   menu: 메뉴 열기
   footer: "성인을 위한 랜덤 채팅 가이드. 18세 이상만 이용할 수 있습니다. Omegle.com LLC와 관련이 없습니다."
 vi:
+  reviews: Đánh giá các web chat
+  like: Các web giống Omegle
   name: Tiếng Việt
   date: 22/12/2026
   title: "Omezy: cách dùng, độ an toàn, ứng dụng và web thay thế"

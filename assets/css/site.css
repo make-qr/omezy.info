@@ -1068,3 +1068,6 @@ body.page-post {
 .lang-switch a[aria-current] { color: var(--text); font-weight: 600; border-bottom: 2px solid var(--accent); }
 html[lang="ja"] .post-deck, html[lang="ko"] .post-deck, html[lang="ja"] .prose em, html[lang="ko"] .prose em { font-style: normal; }
 html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] .prose { word-break: keep-all; }
+
+.post-top-cta { margin: 0 0 1.5rem; }
+.home-section + .home-section > .section-title:first-child { margin-top: 2rem; }

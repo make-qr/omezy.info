@@ -22,7 +22,7 @@ Omezy 대안을 찾는 이유는 평범합니다. 대기가 길거나, 시간이
 | Umingle | 텍스트, 영상 | 브라우저 | 국가와 언어 필터는 프리미엄 |
 | Joingy | 텍스트, 영상 | 브라우저 | 텍스트 전용 공간이 따로 있음 |
 | Chatroulette | 영상(텍스트 가능) | 브라우저, iOS, Android | 여성 필터에 사이트 내 화폐 필요 |
-| OmeTV | 영상 | 브라우저, 앱 | 2025년 스토어에서 앱 삭제 |
+| OmeTV | 영상 | 브라우저, 앱 | 2025년 호주 스토어에서 앱 삭제 |
 | Monkey | 영상(메시지 가능) | 브라우저, Android | 로그인 필요 |
 
 모두 성인용입니다. 꼭 필요한 기능이 있다면 가입하거나 결제하기 전에 해당 사이트에서 확인하세요.
@@ -45,7 +45,7 @@ Omezy 대안을 찾는 이유는 평범합니다. 대기가 길거나, 시간이
 
 ## OmeTV: 익숙한 영상 방식
 
-가장 유명한 이름 중 하나입니다. 2025년 10월 [B&T는](https://www.bandt.com.au/chat-roulette-app-removed-from-google-apple-as-social-media-ban-looms/) 어른이 아이에게 접근한다는 호주 규제 당국의 우려 이후 Apple과 Google이 앱을 삭제했다고 보도했습니다. 지금 상태는 스토어에서 확인하세요.
+가장 유명한 이름 중 하나입니다. 2025년 10월 [호주 규제 기관은](https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-removal-of-video-chat-service-used-for-child-grooming) 어른들이 아이에게 접근하는 데 이용했다는 이유로 Apple과 Google이 호주 스토어에서 앱을 삭제했다고 발표했습니다. 자세한 내용은 [OmeTV 리뷰](/ko/ometv-review/)에 있습니다.
 
 ## Monkey: 친구와 함께
 

@@ -9,6 +9,7 @@ full_width: true
     <div class="post-meta"><span>Omezy Journal</span><span class="sep">·</span><time datetime="{{ page.checked }}">{{ t.date }}</time></div>
     {% include l10n-switch.html %}
     <p class="post-deck">{{ page.description }}</p>
+    {% if page.cta_top %}<p class="post-top-cta"><a class="btn chat-cta-link" href="{{ site.chat_url }}" data-cta="chat" data-cta-placement="top">{{ t.chat }}</a></p>{% endif %}
   </header>
   <figure class="post-hero"><img src="{{ page.image }}" alt="" width="1200" height="630" fetchpriority="high"></figure>
   <div class="post-layout">
@@ -27,7 +28,7 @@ full_width: true
       <aside class="related-posts" aria-label="{{ t.more }}">
         <h2 class="sidebar-title">{{ t.more }}</h2>
         <ul class="related-list">
-          {% assign pages = site.pages | where: "lang", page.lang %}{% for k in site.data.l10n.keys %}{% unless k == page.l10n_key %}{% assign p = pages | where: "l10n_key", k | first %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+          {% assign pages = site.pages | where: "lang", page.lang %}{% if page.cta_top %}{% assign more = site.data.l10n.review_keys %}{% else %}{% assign more = site.data.l10n.keys %}{% endif %}{% for k in more %}{% unless k == page.l10n_key %}{% assign p = pages | where: "l10n_key", k | first %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
           {% endunless %}{% endfor %}
         </ul>
       </aside>

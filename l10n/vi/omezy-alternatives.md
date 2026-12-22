@@ -22,7 +22,7 @@ Người ta tìm web thay thế Omezy vì những lý do rất bình thường: 
 | Umingle | Chữ, video | Trình duyệt | Gói Premium có lọc quốc gia và ngôn ngữ |
 | Joingy | Chữ, video | Trình duyệt | Có khu riêng chỉ chat chữ |
 | Chatroulette | Video, có thể gõ chữ | Trình duyệt, iOS, Android | Lọc nữ tốn tiền ảo của web |
-| OmeTV | Video | Trình duyệt, app | App bị gỡ khỏi kho năm 2025 |
+| OmeTV | Video | Trình duyệt, app | App bị gỡ tại Úc năm 2025 |
 | Monkey | Video, có nhắn tin | Trình duyệt, Android | Yêu cầu đăng nhập |
 
 Tất cả đều dành cho người lớn. Nếu bạn cần một tính năng cụ thể, hãy xem lại trên web đó trước khi đăng ký hay trả tiền.
@@ -45,7 +45,7 @@ Có từ năm 2009, web nói dùng cả kiểm tra tự động và người ki�
 
 ## OmeTV: kiểu video quen thuộc
 
-Đây là một trong những tên nổi tiếng nhất. Tháng 10/2025, [B&T đưa tin](https://www.bandt.com.au/chat-roulette-app-removed-from-google-apple-as-social-media-ban-looms/) Apple và Google đã gỡ app này sau khi cơ quan quản lý của Úc lo ngại người lớn tiếp cận trẻ em. Hãy xem tình trạng hiện tại trên kho ứng dụng của bạn.
+Đây là một trong những tên nổi tiếng nhất. Tháng 10/2025, [cơ quan quản lý của Úc thông báo](https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-removal-of-video-chat-service-used-for-child-grooming) Apple và Google đã gỡ app này khỏi kho ứng dụng tại Úc, vì có người lớn dùng app để dụ dỗ trẻ em. Chi tiết có trong bài [đánh giá OmeTV](/vi/ometv-review/).
 
 ## Monkey: vào cùng bạn bè
 

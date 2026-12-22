@@ -25,7 +25,7 @@ The right replacement depends on which of those is yours, so this page is organi
 | Umingle | Text, video | Browser | Premium adds country and language filters |
 | Joingy | Text, video | Browser | Separate text-only section |
 | Chatroulette | Video, with a text option | Browser, iOS, Android | Women filter costs in-app currency |
-| OmeTV | Video | Browser, mobile app | App removed from stores in 2025, check its status |
+| OmeTV | Video | Browser, mobile app | App removed from Australian stores in 2025 |
 | Monkey | Video, with messages | Browser, Android | Asks you to sign in |
 
 The table lists what each site describes on its home page. If a feature matters to you, confirm it there before you sign up or pay. These services are meant for adults.
@@ -70,7 +70,7 @@ There is an in-app currency called Quids. You start with 10, and each match made
 
 OmeTV describes itself as a random video chat with a mobile app. It is one of the best-known names in this group, and it works on the web too.
 
-Its app has had a rough time. In October 2025, [B&T reported](https://www.bandt.com.au/chat-roulette-app-removed-from-google-apple-as-social-media-ban-looms/) that Apple and Google had removed it after Australia's online safety regulator raised concerns about children being contacted by adults. If you want the app, check your own store for its current status and confirm the developer first.
+Its app has had a rough time. In October 2025, [Australia's online safety regulator announced](https://www.esafety.gov.au/newsroom/media-releases/esafety-secures-removal-of-video-chat-service-used-for-child-grooming) that Apple and Google had removed it from their Australian stores, because adults had used it to groom children. Our [OmeTV review]({{ "/ometv-review/" | relative_url }}) covers the app, the rules, and the sign-in step.
 
 **Choose it if** you want video first and do not mind a busy, fast-moving crowd.
 

@@ -2,5 +2,5 @@
 {%- unless l10n_key -%}
   {%- if page.url == '/category/omezy/' -%}{%- assign l10n_key = 'home' -%}{%- endif -%}
   {%- assign l10n_slug = page.url | remove: '/' -%}
-  {%- if site.data.l10n.keys contains l10n_slug -%}{%- assign l10n_key = l10n_slug -%}{%- endif -%}
+  {%- if site.data.l10n.keys contains l10n_slug or site.data.l10n.review_keys contains l10n_slug -%}{%- assign l10n_key = l10n_slug -%}{%- endif -%}
 {%- endunless -%}

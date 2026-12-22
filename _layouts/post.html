@@ -24,6 +24,7 @@ full_width: true
     {% if page.excerpt %}
     <p class="post-deck">{{ page.excerpt }}</p>
     {% endif %}
+    {% if page.cta_top %}<p class="post-top-cta"><a class="btn chat-cta-link" href="{{ site.chat_url }}" data-cta="chat" data-cta-placement="top">Start chatting on Minglezy</a></p>{% endif %}
   </header>
 
   {% include post-cover.html post=page %}
