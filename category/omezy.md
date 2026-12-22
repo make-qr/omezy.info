@@ -12,6 +12,7 @@ category_slug: omezy
 <section class="archive-header">
   <h1>Omezy, explained</h1>
   <p class="archive-lead">What Omezy is, how it handles safety, whether you need an app, and how it compares with Omegle and other random chat sites.</p>
+  {% include l10n-switch.html %}
 </section>
 
 {% include category-pills.html active='omezy' %}

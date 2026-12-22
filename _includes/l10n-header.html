@@ -1,0 +1,18 @@
+{% assign t = site.data.l10n[page.lang] %}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | append: page.lang | append: '/' | relative_url }}">
+      <img class="brand-icon" src="{{ '/assets/images/omezy-brand.svg' | relative_url }}" alt="Omezy" width="120" height="32" decoding="async">
+      <span class="brand-text"><strong>Omezy</strong><small>Journal</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{{ t.menu }}">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="{{ t.home }}">
+      <a href="{{ '/' | append: page.lang | append: '/' | relative_url }}">{{ t.home }}</a>
+      {% for k in site.data.l10n.keys %}<a href="{{ '/' | append: page.lang | append: '/' | append: k | append: '/' | relative_url }}">{{ t.nav[forloop.index0] }}</a>
+      {% endfor %}
+      <a href="{{ site.chat_url }}" class="nav-cta chat-cta-link" data-cta="chat" data-cta-placement="nav">{{ t.chat }}</a>
+    </nav>
+  </div>
+</header>

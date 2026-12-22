@@ -1,0 +1,109 @@
+# Interface text for the translated Omezy pages in /l10n/. English lives in _posts.
+order: [en, es, fr, de, pt, ja, ko, vi]
+keys: [what-is-omezy, is-omezy-safe, omezy-app, omezy-alternatives, omezy-vs-omegle]
+en: {name: English}
+es:
+  name: Español
+  date: 22 de diciembre de 2026
+  title: "Guía de Omezy: cómo funciona, seguridad, app y alternativas"
+  description: "Respuestas sobre el chat al azar de Omezy: qué es, si es seguro, si tiene app, en qué se diferencia de Omegle y qué alternativas hay."
+  heading: Omezy, explicado
+  nav: [Qué es, Seguridad, App, Alternativas, Vs Omegle]
+  home: Inicio
+  chat: Chatear en Minglezy
+  ready: ¿Listo para hablar con alguien?
+  toc: En esta página
+  more: Sigue leyendo
+  read: Leer
+  menu: Abrir el menú
+  footer: "Guías para adultos sobre chat al azar. Solo mayores de 18 años. Sin relación con Omegle.com LLC."
+fr:
+  name: Français
+  date: 22 décembre 2026
+  title: "Guide Omezy : fonctionnement, sécurité, appli et alternatives"
+  description: "Tout sur le chat aléatoire Omezy : ce que c'est, s'il est sûr, s'il existe une appli, ce qui le distingue d'Omegle et par quoi le remplacer."
+  heading: Omezy, expliqué
+  nav: [C'est quoi, Sécurité, Appli, Alternatives, Vs Omegle]
+  home: Accueil
+  chat: Discuter sur Minglezy
+  ready: Prêt à parler avec quelqu'un ?
+  toc: Sur cette page
+  more: À lire aussi
+  read: Lire
+  menu: Ouvrir le menu
+  footer: "Guides du chat aléatoire pour adultes. Réservé aux 18 ans et plus. Sans lien avec Omegle.com LLC."
+de:
+  name: Deutsch
+  date: 22. Dezember 2026
+  title: "Omezy-Ratgeber: Funktionen, Sicherheit, App und Alternativen"
+  description: "Antworten zum Zufallschat Omezy: was es ist, ob es sicher ist, ob es eine App gibt, was es von Omegle unterscheidet und welche Alternativen es gibt."
+  heading: Omezy einfach erklärt
+  nav: [Was ist das, Sicherheit, App, Alternativen, Vs. Omegle]
+  home: Start
+  chat: Auf Minglezy chatten
+  ready: Bereit für ein Gespräch?
+  toc: Auf dieser Seite
+  more: Weiterlesen
+  read: Lesen
+  menu: Menü öffnen
+  footer: "Ratgeber zum Zufallschat für Erwachsene. Nur ab 18 Jahren. Keine Verbindung zu Omegle.com LLC."
+pt:
+  name: Português
+  date: 22 de dezembro de 2026
+  title: "Guia do Omezy: como funciona, segurança, app e alternativas"
+  description: "Respostas sobre o chat aleatório Omezy: o que é, se é seguro, se tem app, em que difere do Omegle e quais são as alternativas."
+  heading: Omezy explicado
+  nav: [O que é, Segurança, App, Alternativas, Vs Omegle]
+  home: Início
+  chat: Conversar no Minglezy
+  ready: Pronto para conversar?
+  toc: Nesta página
+  more: Continue lendo
+  read: Ler
+  menu: Abrir o menu
+  footer: "Guias de chat aleatório para adultos. Somente maiores de 18 anos. Sem vínculo com a Omegle.com LLC."
+ja:
+  name: 日本語
+  date: 2026年12月22日
+  title: "Omezyガイド：使い方、安全性、アプリ、代わりのサイト"
+  description: "ランダムチャットOmezyについて、仕組み、安全性、アプリの有無、Omegleとの違い、代わりになるサイトをまとめました。"
+  heading: Omezyをわかりやすく解説
+  nav: [Omezyとは, 安全性, アプリ, 代わりのサイト, Omegleと比較]
+  home: ホーム
+  chat: Minglezyでチャットする
+  ready: 誰かと話してみませんか？
+  toc: 目次
+  more: ほかの記事
+  read: 読む
+  menu: メニューを開く
+  footer: "大人向けのランダムチャットガイドです。18歳以上限定。Omegle.com LLCとは関係ありません。"
+ko:
+  name: 한국어
+  date: 2026년 12월 22일
+  title: "Omezy 가이드: 이용 방법, 안전, 앱, 대안"
+  description: "랜덤 채팅 Omezy가 무엇인지, 안전한지, 앱이 있는지, Omegle과 무엇이 다른지, 어떤 대안이 있는지 정리했습니다."
+  heading: 한눈에 보는 Omezy
+  nav: [Omezy란, 안전, 앱, 대안, Omegle 비교]
+  home: 홈
+  chat: Minglezy에서 채팅하기
+  ready: 이야기할 준비가 되셨나요?
+  toc: 목차
+  more: 더 읽어 보기
+  read: 읽기
+  menu: 메뉴 열기
+  footer: "성인을 위한 랜덤 채팅 가이드. 18세 이상만 이용할 수 있습니다. Omegle.com LLC와 관련이 없습니다."
+vi:
+  name: Tiếng Việt
+  date: 22/12/2026
+  title: "Omezy: cách dùng, độ an toàn, ứng dụng và web thay thế"
+  description: "Giải đáp về web chat với người lạ Omezy: là gì, có an toàn không, có app không, khác Omegle ra sao và có web nào thay thế."
+  heading: Tìm hiểu về Omezy
+  nav: [Omezy là gì, An toàn, Ứng dụng, Web thay thế, So với Omegle]
+  home: Trang chủ
+  chat: Chat trên Minglezy
+  ready: Bạn muốn trò chuyện với ai đó?
+  toc: Nội dung
+  more: Đọc tiếp
+  read: Đọc
+  menu: Mở menu
+  footer: "Hướng dẫn chat với người lạ dành cho người lớn. Chỉ dành cho người từ 18 tuổi. Không liên quan đến Omegle.com LLC."

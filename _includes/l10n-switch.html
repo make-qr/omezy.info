@@ -1,0 +1,5 @@
+{% include l10n-key.html %}{% if l10n_key %}{% assign l10n_cur = page.lang | default: 'en' %}{% if l10n_key == 'home' %}{% assign l10n_en = '/category/omezy/' %}{% assign l10n_tail = '' %}{% else %}{% capture l10n_tail %}{{ l10n_key }}/{% endcapture %}{% capture l10n_en %}/{{ l10n_tail }}{% endcapture %}{% endif %}
+<nav class="lang-switch" aria-label="Language">
+  {% for l in site.data.l10n.order %}{% if l == 'en' %}{% assign l10n_href = l10n_en %}{% else %}{% capture l10n_href %}/{{ l }}/{{ l10n_tail }}{% endcapture %}{% endif %}<a href="{{ l10n_href | relative_url }}" lang="{{ l }}" hreflang="{{ l }}"{% if l == l10n_cur %} aria-current="page"{% endif %}>{{ site.data.l10n[l].name }}</a>
+  {% endfor %}
+</nav>{% endif %}

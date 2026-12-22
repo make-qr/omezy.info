@@ -1060,3 +1060,11 @@ body.page-post {
 @media (max-width: 640px) {
   .prose table { display: block; overflow-x: auto; }
 }
+
+/* Language switcher on the Omezy pages */
+.lang-switch { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin: 0.75rem 0 1.25rem; font-size: 0.88rem; }
+.lang-switch a { color: var(--text-muted); padding: 0.2rem 0; }
+.lang-switch a:hover { color: var(--text); }
+.lang-switch a[aria-current] { color: var(--text); font-weight: 600; border-bottom: 2px solid var(--accent); }
+html[lang="ja"] .post-deck, html[lang="ko"] .post-deck, html[lang="ja"] .prose em, html[lang="ko"] .prose em { font-style: normal; }
+html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] .prose { word-break: keep-all; }

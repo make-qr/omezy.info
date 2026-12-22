@@ -1,0 +1,25 @@
+---
+layout: default
+full_width: true
+---
+{% assign t = site.data.l10n[page.lang] %}
+<section class="archive-header">
+  <h1>{{ t.heading }}</h1>
+  <p class="archive-lead">{{ page.description }}</p>
+  {% include l10n-switch.html %}
+  <p><a class="btn chat-cta-link" href="{{ site.chat_url }}" data-cta="chat" data-cta-placement="home-hero">{{ t.chat }}</a></p>
+</section>
+<section class="home-section archive-listing">
+  <div class="post-card-grid">
+    {% assign pages = site.pages | where: "lang", page.lang %}{% for k in site.data.l10n.keys %}{% assign p = pages | where: "l10n_key", k | first %}
+    <article class="post-card">
+      <a class="post-card-image" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ p.image }}" alt="" loading="lazy" decoding="async" width="400" height="225"></a>
+      <div class="post-card-body">
+        <h2 class="post-card-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+        <p class="post-card-excerpt">{{ p.description }}</p>
+        <div class="post-card-footer"><div class="post-card-meta">{{ t.date }}</div><a class="post-card-read" href="{{ p.url | relative_url }}" aria-label="{{ t.read }}: {{ p.title | escape }}">{{ t.read }}<span aria-hidden="true"> →</span></a></div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
