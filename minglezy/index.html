@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/images/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css?v=6">
+<meta name="theme-color" content="#FFFFFF">
+<script src="/assets/js/theme.js?v=1"></script>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PXD8HD0HK6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-PXD8HD0HK6');
+</script>
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a.chat-cta-link, a[data-cta="chat"]');
+    if (!a || typeof gtag !== 'function') return;
+    gtag('event', 'chat_cta_click', {
+      event_category: 'conversion',
+      event_label: a.getAttribute('data-cta-placement') || 'unknown',
+      link_url: a.href
+    });
+  });
+</script>
+
+<!-- Begin Jekyll SEO tag v2.9.0 -->
+<title>Minglezy explained: text, voice, and video chat as a guest | Omezy Journal</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Minglezy explained: text, voice, and video chat as a guest" />
+<meta name="author" content="Omezy Journal" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="Minglezy is the chat site behind the buttons on this blog. What it does, what it stores, what is missing, and when another site is the better choice." />
+<meta name="twitter:description" property="og:description" content="Minglezy is the chat site behind the buttons on this blog. What it does, what it stores, what is missing, and when another site is the better choice." />
+<link rel="canonical" href="https://omezy.info/minglezy/" />
+<meta property="og:url" content="https://omezy.info/minglezy/" />
+<meta property="og:site_name" content="Omezy Journal" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-29T00:00:00+00:00" />
+<meta property="article:modified_time" content="2026-12-29T00:00:00+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80" />
+<meta name="twitter:title" content="Minglezy explained: text, voice, and video chat as a guest" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Omezy Journal"},"dateModified":"2026-12-29T00:00:00+00:00","datePublished":"2026-12-29T00:00:00+00:00","description":"Minglezy is the chat site behind the buttons on this blog. What it does, what it stores, what is missing, and when another site is the better choice.","headline":"Minglezy explained: text, voice, and video chat as a guest","image":"https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80","mainEntityOfPage":{"@type":"WebPage","@id":"https://omezy.info/minglezy/"},"url":"https://omezy.info/minglezy/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+
+
+</head>
+<body class="page-post">
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 274 74" width="118" height="32" role="img" aria-label="Omezy"><path class="mark-left" d="M11.85 54.22A30 30 0 0 1 48.69 7.07L39.71 18.56A15.5 15.5 0 0 0 20.82 42.74ZM11.85 54.22L5.38 62.50L2.29 36.18L9.48 45.00Z"/><path class="mark-right" d="M52.15 9.78A30 30 0 0 1 15.31 56.93L24.29 45.44A15.5 15.5 0 0 0 43.18 21.26Z"/><path class="mark-stroke" d="M80 62V18M80 34.5a11 11.5 0 0 1 22 0V62M102 34.5a11 11.5 0 0 1 22 0V62M142 40H177A17.5 17 0 1 0 171.5 52.5"/><path class="mark-fill" d="M190 18H222V27L204.5 52H222.5V62H189V53L206.5 28H190ZM228 18H239.6L250 45.5L260.4 18H272L250.5 72.5H239L244.3 59.3Z"/></svg><span class="brand-journal">Journal</span>
+
+    </a>
+    <button type="button" class="theme-toggle" aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.9 8.9 0 1 0 11.1 11.1z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M11 1.5h2v3.5h-2zM11 19h2v3.5h-2zM1.5 11H5v2H1.5zM19 11h3.5v2H19zM4.6 6l1.4-1.4 2.4 2.4L7 8.4zM15.6 17l1.4-1.4 2.4 2.4-1.4 1.4zM4.6 18 7 15.6 8.4 17 6 19.4zM15.6 7 18 4.6 19.4 6 17 8.4z"/></svg></button>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/posts/">Articles</a>
+      <a href="/category/omezy/">Omezy</a>
+      <a href="/category/reviews/">Reviews</a>
+      <a href="/category/how-to-chat/">How-to</a>
+      <a href="/category/chat-culture/">Culture</a>
+      <a href="/category/safety/">Safety</a>
+      <a href="/category/use-cases/">Use cases</a>
+      <a href="https://omezy.net/">omezy.net</a>
+      <a href="https://minglezy.com/" class="nav-cta chat-cta-link" data-cta="chat" data-cta-placement="nav">Start chatting</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="site-main">
+    <div class="container container-wide">
+      <article class="post-page" data-post-url="/minglezy/" data-post-title="Minglezy explained: text, voice, and video chat as a guest">
+  <header class="post-header">
+    <h1>Minglezy explained: text, voice, and video chat as a guest</h1>
+    <div class="post-meta">
+      
+      <span>By <a href="/author/omezy-journal/">Omezy Journal</a></span>
+      
+      
+      <span class="sep">·</span>
+      <a href="/category/reviews/">Reviews</a>
+      
+      
+      <span class="sep">·</span>
+      <time datetime="2026-12-29T00:00:00+00:00">December 29, 2026</time>
+      
+      <span class="sep">·</span>
+      
+
+
+<span class="reading-time">4 min read</span>
+
+    </div>
+    
+
+    
+    <p class="post-deck">Minglezy is the chat site behind the buttons on this blog. What it does, what it stores, what is missing, and when another site is the better choice.</p>
+    
+    <p class="post-top-cta"><a class="btn chat-cta-link" href="https://minglezy.com/" data-cta="chat" data-cta-placement="top">Start chatting on Minglezy</a></p>
+  </header>
+
+  
+
+
+
+  
+  <figure class="post-hero">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Three cups of latte art between green plants" width="1200" height="630" fetchpriority="high">
+    
+  </figure>
+  
+
+  <div class="post-layout">
+    <div class="post-main">
+      <nav id="post-toc" class="post-toc-mobile" aria-label="Table of contents" hidden>
+        <strong>On this page</strong>
+        <ol id="post-toc-list"></ol>
+      </nav>
+
+      <div class="post-body prose">
+        <p><a href="https://minglezy.com/">Minglezy</a> is one-to-one random chat for adults. You pick text, voice, or video, choose a region, and talk to a stranger in your browser. There is no sign-up, and nothing to pay for.</p>
+
+<p>You have probably noticed the name already, since every chat button on this blog leads there. That is a good reason to explain it properly, including the parts it does not do well.</p>
+
+<p><em>Disclosure: Minglezy has the same owner as omezy.net, Reducha, and this blog. Read this as a description by people with an interest in it, and not as an independent review. Details come from Minglezy’s own pages, read on December 29, 2026.</em></p>
+
+<h2 id="minglezy-at-a-glance">Minglezy at a glance</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Question</th>
+      <th>Answer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ways to chat</td>
+      <td>Text, voice, video</td>
+    </tr>
+    <tr>
+      <td>Account</td>
+      <td>None, you get a guest nickname</td>
+    </tr>
+    <tr>
+      <td>Price</td>
+      <td>Free, no card or email</td>
+    </tr>
+    <tr>
+      <td>Matching</td>
+      <td>By region</td>
+    </tr>
+    <tr>
+      <td>Match by interest</td>
+      <td>Not offered</td>
+    </tr>
+    <tr>
+      <td>App</td>
+      <td>Runs in the browser, can be installed from it</td>
+    </tr>
+    <tr>
+      <td>Extras</td>
+      <td>Games, meet again, calling a friend by code</td>
+    </tr>
+    <tr>
+      <td>Minimum age</td>
+      <td>18</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="three-modes-and-why-voice-matters">Three modes, and why voice matters</h2>
+
+<p>Text keeps your camera and microphone off. Video turns both on. Voice sits between them and uses the microphone only.</p>
+
+<p>Voice is the mode that most random chat sites leave out. It carries tone and humor, and you do not have to think about your hair or the room behind you. It is a good choice for language practice, because you train your ear without performing for a camera. If you are unsure which mode fits you, <a href="/text-vs-voice-vs-video-which-to-pick/">text vs voice vs video</a> goes through them.</p>
+
+<p>You are paired with someone who is live in the mode you chose.</p>
+
+<h2 id="choosing-where-to-look">Choosing where to look</h2>
+
+<p>There are three regions. Same country looks near you, other countries looks abroad, and worldwide takes anyone. If nobody fits after 30 seconds, the search widens to everywhere and tells you.</p>
+
+<p>Worldwide is the fastest. Same country is better if you want a shared language, but expect to wait at quiet hours. Minglezy is a newer site, and it does not have the crowd of a name like <a href="/ometv-review/">OmeTV</a>.</p>
+
+<h2 id="things-to-do-besides-pressing-next">Things to do besides pressing Next</h2>
+
+<p><strong>Games while you wait.</strong> Block Fit, Five Balls, Double Up, and Five in a Row fill the gap, and the site asks you when someone is ready.</p>
+
+<p><strong>Games together.</strong> You can invite the other person to Tic Tac Toe, Five in a Row, or This or That.</p>
+
+<p><strong>A question to send.</strong> If your mind goes blank, ask for a prompt. You can change it before you send it. For more of your own, see <a href="/icebreakers-that-dont-feel-creepy-2026/">our icebreakers</a>.</p>
+
+<p><strong>Meet again.</strong> If both of you agree, you can find each other on a later visit, with no account.</p>
+
+<p><strong>Call a friend.</strong> Swap a six-character code to talk with somebody you already know.</p>
+
+<p><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Chicago skyline beside the lake in evening light" /></p>
+
+<h2 id="what-it-knows-about-you">What it knows about you</h2>
+
+<p>No account does not mean no data. The privacy policy lists your IP address, browser and device type, approximate region, and connection times. Text messages pass through the server on their way to the other person, and the policy says they are not stored.</p>
+
+<p>Voice and video go straight between the two browsers when the network allows it, and through a relay when it does not. In a direct connection the two devices exchange network addresses, so a skilled person could learn your IP address. This is true of most browser video chat.</p>
+
+<p>Your nickname, region, game scores, and the people you agreed to meet again are kept in your own browser. If you clear it, they are gone. Nobody can restore them for you.</p>
+
+<h2 id="rules-and-safety-tools">Rules and safety tools</h2>
+
+<p>Minglezy bans nudity, sexual content, hate speech, harassment, and fake camera feeds. It also says it is not a dating site, and its terms tell people not to use it to arrange personal meetings.</p>
+
+<p>Next takes you to a new person. Block stops your browser from being matched with theirs again. Report does the same and sends the reason. As on any site without accounts, a determined person can return with a different browser, so a block is a strong filter and not a wall.</p>
+
+<p>What no tool can do is stop the other side from recording. Keep your full name, workplace, and address out of the talk, and out of the camera’s view. The <a href="/adult-random-chat-safety-checklist/">safety checklist</a> has the rest.</p>
+
+<h2 id="where-another-site-is-better">Where another site is better</h2>
+
+<p>We would rather send you to the right place than have you leave annoyed.</p>
+
+<ul>
+  <li><strong>You want to match by hobby:</strong> <a href="/umingle-review/">Umingle</a> and <a href="/chitchat-gg-review/">Chitchat</a> are built around interests.</li>
+  <li><strong>You want a friend list and saved chats:</strong> Chitchat has them for people with accounts.</li>
+  <li><strong>You want a large video crowd:</strong> OmeTV and <a href="/chatroulette/">Chatroulette</a> are much older and better known.</li>
+  <li><strong>You want a group room:</strong> <a href="/reducha/">Reducha</a> has one for each country. It has the same owner.</li>
+  <li><strong>You want an app from a store:</strong> <a href="/azar/">Azar</a> is built as one.</li>
+</ul>
+
+<p>Minglezy is the better fit if you want voice, if you refuse to make an account, or if you dislike being sold filters and coins. The <a href="/sites-like-omegle/">comparison of sites like Omegle</a> shows all twelve together.</p>
+
+<h2 id="minglezy-and-omezynet">Minglezy and omezy.net</h2>
+
+<p>The two have the same owner and the same three modes, so people ask how they differ. <a href="/omezy/">Omezy.net</a> lets you add one interest and stops guest voice and video at 15 minutes. Minglezy has no interest box and lists no time limit, and it adds the games, the meet-again button, and friend codes.</p>
+
+<p>If you want to be matched on a topic, use omezy.net. If you want to talk for longer, use Minglezy.</p>
+
+<h2 id="quick-answers">Quick answers</h2>
+
+<p><strong>Is Minglezy free?</strong> Yes. Text, voice, and video cost nothing, and it does not ask for a card.</p>
+
+<p><strong>Is Minglezy the same as Omegle?</strong> No. Omegle closed in November 2023. Minglezy is a separate service and is not affiliated with it.</p>
+
+<p><strong>Can I use it without a camera?</strong> Yes, in text or voice mode.</p>
+
+<p><strong>Does it save my messages?</strong> Its policy says no. The other person can still take a screenshot.</p>
+
+<p><strong>Can I find someone again?</strong> Only if you both agreed to it before the chat ended.</p>
+
+      </div>
+
+      
+
+
+
+<aside class="chat-cta-box chat-cta-box--strong" aria-label="Start chatting on Minglezy">
+  <p class="chat-cta-lead">Ready to try a conversation?</p>
+  <p class="chat-cta-actions">
+    <a class="btn chat-cta-link" href="https://minglezy.com/" data-cta="chat" data-cta-placement="end">Start chatting on Minglezy</a>
+    <a class="btn btn-outline" href="/category/safety/">Random chat safety guides</a>
+  </p>
+</aside>
+
+
+
+      <footer class="post-footer">
+        <a href="/posts/">← All posts</a>
+        <a href="https://minglezy.com/" class="cta-chat chat-cta-link" data-cta="chat" data-cta-placement="footer">Start chatting on Minglezy</a>
+      </footer>
+    </div>
+
+    <aside class="post-sidebar">
+      <nav id="post-toc-desktop" class="post-toc" aria-label="Table of contents" hidden>
+        <strong>On this page</strong>
+        <ol id="post-toc-list-desktop"></ol>
+      </nav>
+      
+
+<aside class="related-posts" aria-label="Related articles">
+  <h2 class="sidebar-title">Keep reading</h2>
+  <ul class="related-list">
+    
+      
+      
+        
+          
+          <li><a href="/thundr/">Thundr review: is it free, is it safe, and what are coins for?</a></li>
+        
+      
+    
+      
+      
+        
+          
+          <li><a href="/reducha/">Reducha explained: free random video and text chat with no account</a></li>
+        
+      
+    
+      
+      
+        
+      
+    
+      
+      
+        
+      
+    
+      
+      
+      
+    
+      
+      
+        
+          
+          <li><a href="/joingy/">Joingy review: free, no sign-up, but it keeps chat logs</a></li>
+        
+      
+    
+      
+      
+        
+          
+          <li><a href="/chatroulette/">Chatroulette review: Quids, face-based filters, and who it suits</a></li>
+        
+      
+    
+      
+    
+  </ul>
+</aside>
+
+      <div class="sidebar-cta">
+        <p><strong>Ready to talk?</strong></p>
+        <a class="btn chat-cta-link" href="https://minglezy.com/" data-cta="chat" data-cta-placement="sidebar">Start chatting on Minglezy</a>
+      </div>
+    </aside>
+  </div>
+</article>
+
+    </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="https://omezy.net/" aria-label="Omezy"><svg class="brand-mark" viewBox="0 0 274 74" width="118" height="32" role="img" aria-label="Omezy"><path class="mark-left" d="M11.85 54.22A30 30 0 0 1 48.69 7.07L39.71 18.56A15.5 15.5 0 0 0 20.82 42.74ZM11.85 54.22L5.38 62.50L2.29 36.18L9.48 45.00Z"/><path class="mark-right" d="M52.15 9.78A30 30 0 0 1 15.31 56.93L24.29 45.44A15.5 15.5 0 0 0 43.18 21.26Z"/><path class="mark-stroke" d="M80 62V18M80 34.5a11 11.5 0 0 1 22 0V62M102 34.5a11 11.5 0 0 1 22 0V62M142 40H177A17.5 17 0 1 0 171.5 52.5"/><path class="mark-fill" d="M190 18H222V27L204.5 52H222.5V62H189V53L206.5 28H190ZM228 18H239.6L250 45.5L260.4 18H272L250.5 72.5H239L244.3 59.3Z"/></svg><span class="brand-journal">Journal</span>
+</a>
+        <p>The official blog of omezy.net. Guides for random text, voice, and video chat. 18+ only.</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <div class="footer-links">
+          <a href="/category/how-to-chat/">How-to</a>
+          <a href="/category/safety/">Safety</a>
+          <a href="/posts/">All articles</a>
+          <a href="/sites-like-omegle/">Sites like Omegle</a>
+        </div>
+      </div>
+      <div>
+        <strong>Omezy</strong>
+        <div class="footer-links">
+          <a href="/what-is-omezy/">What is Omezy?</a>
+          <a href="https://omezy.net/">omezy.net</a>
+          <a href="https://minglezy.com/" class="chat-cta-link" data-cta="chat" data-cta-placement="footer-col">Start chatting</a>
+          <a href="https://omezy.net/safety-tips.html">Safety tips</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 Omezy. Omezy Journal is the official blog of <a href="https://omezy.net/">omezy.net</a>. Not affiliated with Omegle.com LLC.</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+
+</body>
+</html>
