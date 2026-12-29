@@ -1,7 +1,7 @@
 ---
 layout: l10n
 title: "Qu'est-ce qu'Omezy ? Le chat texte, vocal et vidéo expliqué"
-description: "Omezy est un chat aléatoire en tête-à-tête, réservé aux adultes, dans le navigateur. Déroulement d'une session, droits des invités et raisons pour lesquelles plusieurs sites portent ce nom."
+description: "Omezy est un chat aléatoire en tête-à-tête pour adultes, dans le navigateur. Déroulement, droits des invités et pourquoi plusieurs sites portent ce nom."
 lang: fr
 full_width: true
 l10n_key: what-is-omezy

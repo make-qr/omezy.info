@@ -1,7 +1,7 @@
 ---
 layout: l10n
 title: "¿Qué es Omezy? Chat de texto, voz y video explicado"
-description: "Omezy es un chat al azar, uno a uno y para adultos, que funciona en el navegador. Así es una sesión, qué puede hacer un invitado y por qué hay varias webs con ese nombre."
+description: "Omezy es un chat al azar, uno a uno y para adultos, en el navegador. Cómo es una sesión, qué puede hacer un invitado y por qué hay varias webs con ese nombre."
 lang: es
 full_width: true
 l10n_key: what-is-omezy
