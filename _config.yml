@@ -33,6 +33,10 @@ social:
 defaults:
   - scope:
       path: ""
+    values:
+      image: /assets/images/og-omezy.png
+  - scope:
+      path: ""
       type: posts
     values:
       layout: post

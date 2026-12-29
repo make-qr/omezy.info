@@ -21,10 +21,10 @@ The right replacement depends on which of those is yours, so this page is organi
 
 | Site | Ways to chat | Where it runs | Worth knowing |
 |---|---|---|---|
-| Minglezy | Text, voice, video | Browser | Guest only, no paid tier |
+| [Minglezy]({{ "/minglezy/" | relative_url }}) | Text, voice, video | Browser | Guest only, no paid tier |
 | Umingle | Text, video | Browser | Premium adds country and language filters |
-| Joingy | Text, video | Browser | Separate text-only section |
-| Chatroulette | Video, with a text option | Browser, iOS, Android | Women filter costs in-app currency |
+| [Joingy]({{ "/joingy/" | relative_url }}) | Text, video | Browser | Separate text-only section |
+| [Chatroulette]({{ "/chatroulette/" | relative_url }}) | Video, with a text option | Browser, iOS, Android | Women filter costs in-app currency |
 | OmeTV | Video | Browser, mobile app | App removed from Australian stores in 2025 |
 | Monkey | Video, with messages | Browser, Android | Asks you to sign in |
 

@@ -46,7 +46,7 @@ After that, you are talking. The controls you need are always the same three: ne
 
 A guest does not hand over an email address or a real name. That is convenient, and it also explains the limits.
 
-On omezy.net, everybody is a guest. You can add one interest, up to 32 characters long. A voice or video session ends after 15 minutes, and you can start another one afterwards. Text has no such timer. There is no friend list and no message history once you leave, so if you want to remember a book recommendation, write it down before you press next.
+On omezy.net, everybody is a guest ([our omezy.net page]({{ "/omezy/" | relative_url }}) lists every limit). You can add one interest, up to 32 characters long. A voice or video session ends after 15 minutes, and you can start another one afterwards. Text has no such timer. There is no friend list and no message history once you leave, so if you want to remember a book recommendation, write it down before you press next.
 
 On omezy.io, signing in is optional and free. The site says an account removes the anonymous limits, stores more interests, and gets priority when people are matched. It also says there is no paid tier above that.
 

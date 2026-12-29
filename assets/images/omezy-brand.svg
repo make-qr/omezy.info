@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60" role="img" aria-label="Omezy">
-  <title>Omezy</title>
-  <text x="10" y="42" font-family="DM Sans, Plus Jakarta Sans, Arial Black, Arial, sans-serif" font-size="40" font-weight="700">
-    <tspan fill="#f47b20">ome</tspan><tspan fill="#184476">zy</tspan>
-  </text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 274 74" width="274" height="74" role="img" aria-label="Omezy"><path d="M11.85 54.22A30 30 0 0 1 48.69 7.07L39.71 18.56A15.5 15.5 0 0 0 20.82 42.74ZM11.85 54.22L5.38 62.50L2.29 36.18L9.48 45.00Z" fill="#1452F0"/><path d="M52.15 9.78A30 30 0 0 1 15.31 56.93L24.29 45.44A15.5 15.5 0 0 0 43.18 21.26Z" fill="#3B93FF"/><path d="M80 62V18M80 34.5a11 11.5 0 0 1 22 0V62M102 34.5a11 11.5 0 0 1 22 0V62M142 40H177A17.5 17 0 1 0 171.5 52.5" fill="none" stroke="#0A1F4D" stroke-width="10.5"/><path d="M190 18H222V27L204.5 52H222.5V62H189V53L206.5 28H190ZM228 18H239.6L250 45.5L260.4 18H272L250.5 72.5H239L244.3 59.3Z" fill="#0A1F4D"/></svg>
